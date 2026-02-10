@@ -40,7 +40,7 @@ public class KafkaConfig {
     @Value("${spring.kafka.topic.product-validation-fail}")
     private String productValidationFailTopic;
 
-    @Value("${spring.kafka.topic.product-orchestrator}")
+    @Value("${spring.kafka.topic.orchestrator}")
     private String orchestrator;
 
     @Bean
