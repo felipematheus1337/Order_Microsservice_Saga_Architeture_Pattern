@@ -5,26 +5,23 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Component;
 
-@AllArgsConstructor
 @Component
+@AllArgsConstructor
 public class JsonUtil {
 
-    private final ObjectMapper mapper;
+    private final ObjectMapper objectMapper;
 
     public String toJson(Object object) {
-
         try {
-            return mapper.writeValueAsString(object);
+            return objectMapper.writeValueAsString(object);
         } catch (Exception ex) {
             return "";
         }
-
     }
 
     public Event toEvent(String json) {
-
         try {
-            return mapper.readValue(json, Event.class);
+            return objectMapper.readValue(json, Event.class);
         } catch (Exception ex) {
             return null;
         }

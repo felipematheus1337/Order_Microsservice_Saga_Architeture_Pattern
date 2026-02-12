@@ -10,8 +10,8 @@ import java.util.List;
 
 @Data
 @Builder
-@AllArgsConstructor
 @NoArgsConstructor
+@AllArgsConstructor
 public class Order {
 
     private String id;
@@ -20,5 +20,4 @@ public class Order {
     private String transactionId;
     private double totalAmount;
     private int totalItems;
-
 }
